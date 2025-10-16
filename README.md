@@ -1,5 +1,5 @@
 
-VIDEO LINK:https://drive.google.com/file/d/1Ntnpv_E34XZv0pa1TfsBGd2x70YaE4Lp/view?usp=sharing
+VIDEO LINK: https://drive.google.com/file/d/1dSsQUsNhJttlnw7GhQPEBlnxMQhyq5RX/view?usp=sharing
 
 # 🛍️ E-commerce Product Recommender with AI
 
@@ -316,9 +316,9 @@ curl http://localhost:5000/api/recommendations/user1
 
 ## 👤 Contact
 
-**Your Name** – [Namokar Jain](https://github.com/Namokar05)  
-📧 Email: namokar.jain2004@gmail.com  
-🔗 Project: [GitHub Repo](https://github.com/Namokar05/ecommerce-recommender-ai)
+**Your Name** – [Bhanu Pratap Singh]()  
+📧 Email: bhanupratap14022002@gmail.com  
+🔗 Project: [GitHub Repo]()
 
 ---
 
